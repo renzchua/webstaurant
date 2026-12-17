@@ -1,0 +1,146 @@
+/* para sa logo */
+.logo-placeholder {
+    width: 50px; 
+    height: 50px;
+    background-color: gray; 
+    border-radius: 1px;
+}
+
+.logo-placeholder img {
+    width: 100%;
+    height: 100%;
+}
+/* Hanggang dito */
+
+
+/* Height nung kulay puti */
+.navbar{
+  padding: 20px;
+  background-color: rgba(255, 217, 0, 0.404);
+  opacity: 1;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+
+}
+
+.bg {
+    background-image: url('https://thegoodmeat.ph/wp-content/uploads/2023/11/Ways-to-Cook-Your-Favorite-Meals-the-good-meat.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: fixed;
+    width: 100%;
+    height: 100%;   
+    z-index: -1;
+}
+
+
+.bg::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Adjust the 0.5 to make it lighter/darker */
+    z-index: -2;
+}
+
+.titlecontainer {
+    height: auto;
+    padding: 10vh 5vw; 
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.titlecontainer h2{
+    font-family: 'Poppins', sans-serif;
+    font-size: 50px;
+    font-weight: 800;  
+}
+
+.informationsection{
+    display: flex; /* Enables horizontal layout */
+    flex-wrap: wrap; /* Allows wrapping when screen is small */
+    justify-content: center; /* Centers the items */
+    gap: 50px; /* Adds space between cards */
+    max-width: 90vw;    
+    margin: 0 auto;
+    padding: 10px;
+    margin-top: 10px; 
+    
+}
+
+.restaurantstyle{
+    width: 100%; /*  3 cards on a row */
+    width: 300px;
+    height: 350px;
+    background-color: #ffc400be;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: block;
+}
+
+.informationcard h5{
+    padding-top: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+}
+
+.informationcard p{
+    text-align: justify;
+    padding-left: 15px;
+    padding-right: 15px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+ 
+.restaurant-card-body {
+    padding: 20px;
+  }
+ 
+
+
+  /* SMALL PHONES */
+  @media (max-width: 600px) {
+    .logo-placeholder{
+        width: 20vh; 
+        height: 20vh;
+        background-color: gray; 
+        border-radius: 1px;
+    }
+
+    .dropdown{
+        display: none;
+    }
+    
+ 
+  }
+
+  /* NORMAL SIZE PHONE */
+
+    
+  @media only screen and (min-width: 601px) and (max-width:1024px){
+    
+    .dropdown{
+      display: none;
+    }
+  }
+
+  @media only screen and (min-width: 1025px) {
+ 
+
+    .dropdown_phone{
+      display: none;
+    }
+
+
+}
